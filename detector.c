@@ -9,11 +9,6 @@
 #include <dirent.h>
 #include <stdio.h>
 #include <string.h>
-/* TODO: implement the three functions described in detector.h.
- * Hints: count byte frequencies in a size_t[256] table,
- *        H = -sum(p * log2(p)) over bytes with p > 0,
- *        use lstat()/O_NOFOLLOW so symlinks are never followed. */
-
 
 double shannon_entropy(const uint8_t *buf, size_t len)
 {
